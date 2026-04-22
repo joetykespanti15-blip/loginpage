@@ -1,0 +1,42 @@
+body {
+    font-family: 'Times New Roman', Times, serif;
+    padding: 20px;
+    background-color: #ffffff;
+}
+
+.login-container {
+    max-width: 400px;
+}
+
+.input-group {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    font-size: 24px;
+    margin-bottom: 5px;
+}
+
+/* Large input fields as seen in the screenshot */
+input {
+    width: 100%;
+    padding: 10px;
+    font-size: 40px;
+    border: 1px solid #767676;
+    box-sizing: border-box;
+}
+
+/* Large gray Submit button */
+button {
+    width: 100%;
+    padding: 15px;
+    font-size: 40px;
+    background-color: #efefef;
+    border: 1px solid #767676;
+    cursor: pointer;
+}
+
+button:active {
+    background-color: #dcdcdc;
+}
